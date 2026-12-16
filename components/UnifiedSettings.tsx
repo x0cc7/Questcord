@@ -55,7 +55,7 @@ const UPDATE_TARGETS: readonly UpdateTarget[] = [
         version: PLUGIN_VERSION,
         checkUrl: UPDATE_CHECK_URL,
         releasesUrl: GITHUB_RELEASE_URL,
-        changelogUrl: "https://github.com/zpt0/Questcord/blob/main/CHANGELOG.md",
+        changelogUrl: "https://github.com/x0cc7/Questcord/blob/main/CHANGELOG.md",
     },
 ];
 
@@ -114,8 +114,8 @@ export const config: UnifiedSettingsConfig = {
     pluginName: "Questcord",
     version: PLUGIN_VERSION,
     tagline: "Quest automation with a compact, lane-aware queue and real-time progress.",
-    license: "AGPL-3.0-only · zpt0.dev",
-    sourceUrl: "https://github.com/zpt0/Questcord",
+    license: "AGPL-3.0-only · x0cc7",
+    sourceUrl: "https://github.com/x0cc7/Questcord",
     updates: UPDATE_TARGETS,
     settings,
     definition: definition.definition,

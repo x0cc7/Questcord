@@ -2,11 +2,11 @@
     "name": "questcord",
     "version": "0.1.2",
     "description": "A Vencord plugin that automates Discord Quests with smart real-time progress tracking",
-    "author": "zpt0.dev",
+    "author": "x0cc7",
     "license": "AGPL-3.0-only",
     "repository": {
         "type": "git",
-        "url": "https://github.com/zpt0/Questcord.git"
+        "url": "https://github.com/x0cc7/Questcord.git"
     },
     "keywords": [
         "vencord",

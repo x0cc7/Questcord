@@ -29,7 +29,7 @@ function findElement(
 
 describe("Questcord Vencord plugin actions", () => {
     it("exposes the source repository in the settings config", () => {
-        expect(config.sourceUrl).toBe("https://github.com/zpt0/Questcord");
+        expect(config.sourceUrl).toBe("https://github.com/x0cc7/Questcord");
     });
 
     it("renders the original buttons in the settings header", () => {
@@ -46,7 +46,7 @@ describe("Questcord Vencord plugin actions", () => {
         expect(findElement(rendered, (element) => element.type === FavoriteButton)).toBeDefined();
         const github = findElement(rendered, (element) => element.type === GithubButton);
         expect(github).toBeDefined();
-        expect(github!.props.href).toBe("https://github.com/zpt0/Questcord");
+        expect(github!.props.href).toBe("https://github.com/x0cc7/Questcord");
         expect(github!.props.text).toBe("View source code");
     });
 

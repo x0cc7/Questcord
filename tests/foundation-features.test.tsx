@@ -55,7 +55,7 @@ describe("Questcord shared foundation features", () => {
             String(element.props.href)
         );
 
-        expect(links).toContain("https://github.com/zpt0/Questcord/releases/latest");
-        expect(links).toContain("https://github.com/zpt0/Questcord/blob/main/CHANGELOG.md");
+        expect(links).toContain("https://github.com/x0cc7/Questcord/releases/latest");
+        expect(links).toContain("https://github.com/x0cc7/Questcord/blob/main/CHANGELOG.md");
     });
 });

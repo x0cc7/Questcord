@@ -13,7 +13,7 @@ describe("Questcord feature preservation", () => {
         for (const text of [
             'export const PLUGIN_VERSION = "0.1.2";',
             'export const LOG_PREFIX = "[Questcord]";',
-            'export const GITHUB_REPO = "zpt0/Questcord";',
+            'export const GITHUB_REPO = "x0cc7/Questcord";',
             'export const UPDATES_CHANNEL_ID = "1532348047697121340";',
             'export const SUPPORT_INVITE_CODE = "z6EAqeK48p";',
             'export const SAVED_QUESTS_KEY = "questcord-active-quests";',

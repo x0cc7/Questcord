@@ -1,6 +1,6 @@
 /*
  * Questcord, a Vencord plugin that automates Discord Quests
- * Copyright (c) 2026 zpt0
+ * Copyright (c) 2026 x0cc7
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -18,8 +18,8 @@
 
 export const PLUGIN_VERSION = "0.1.2";
 export const LOG_PREFIX = "[Questcord]";
-export const PLUGIN_AUTHOR = { name: "zpt0.dev", id: 299670891875270656n } as const;
-export const GITHUB_REPO = "zpt0/Questcord";
+export const PLUGIN_AUTHOR = { name: "x0cc7", id: 299670891875270656n } as const;
+export const GITHUB_REPO = "x0cc7/Questcord";
 export const UPDATE_CHECK_URL = GITHUB_REPO
     ? `https://api.github.com/repos/${GITHUB_REPO}/releases/latest`
     : "";

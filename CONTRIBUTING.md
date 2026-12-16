@@ -70,7 +70,7 @@ The `stubs/` directory provides type definitions for Vencord's internal APIs, so
 
 ## Reporting Issues
 
-Use the [Issue Templates](https://github.com/zpt0/Questcord/issues/new/choose) when reporting bugs or requesting features.
+Use the [Issue Templates](https://github.com/x0cc7/Questcord/issues/new/choose) when reporting bugs or requesting features.
 
 ## Code of Conduct
 

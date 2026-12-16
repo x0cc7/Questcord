@@ -2,7 +2,7 @@
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability in Questcord, please report it through [GitHub's security advisory](https://github.com/zpt0/Questcord/security/advisories/new). **Do not open a public issue for security vulnerabilities.**
+If you discover a security vulnerability in Questcord, please report it through [GitHub's security advisory](https://github.com/x0cc7/Questcord/security/advisories/new). **Do not open a public issue for security vulnerabilities.**
 
 We'll respond as quickly as possible and work with you to understand and address the issue.
 
@@ -17,7 +17,7 @@ This plugin operates within the Discord client via Vencord. Potential security c
 
 ## Update check
 
-The plugin asks the GitHub releases API for the newest version (`api.github.com/repos/zpt0/Questcord/releases`) and shows an in-app notice when a newer one exists. The request sends nothing about you and no token. Only the latest release is supported, so please update before reporting.
+The plugin asks the GitHub releases API for the newest version (`api.github.com/repos/x0cc7/Questcord/releases`) and shows an in-app notice when a newer one exists. The request sends nothing about you and no token. Only the latest release is supported, so please update before reporting.
 
 ## Best Practices
 

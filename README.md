@@ -7,13 +7,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/zpt0/Questcord/actions/workflows/ci.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/zpt0/Questcord/ci.yml?branch=main&style=for-the-badge&logo=github&label=CI" alt="CI"/>
+  <a href="https://github.com/x0cc7/Questcord/actions/workflows/ci.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/x0cc7/Questcord/ci.yml?branch=main&style=for-the-badge&logo=github&label=CI" alt="CI"/>
   </a>
-  <a href="https://github.com/zpt0/Questcord/releases">
-    <img src="https://img.shields.io/github/v/release/zpt0/Questcord?style=for-the-badge&logo=github&label=release" alt="Release"/>
+  <a href="https://github.com/x0cc7/Questcord/releases">
+    <img src="https://img.shields.io/github/v/release/x0cc7/Questcord?style=for-the-badge&logo=github&label=release" alt="Release"/>
   </a>
-  <a href="https://github.com/zpt0/Questcord/blob/main/LICENSE">
+  <a href="https://github.com/x0cc7/Questcord/blob/main/LICENSE">
     <img src="https://img.shields.io/badge/license-AGPL--3.0-blue?style=for-the-badge" alt="License"/>
   </a>
   <a href="https://discord.gg/z6EAqeK48p">
@@ -126,7 +126,7 @@
 
 ```bash
 cd path/to/Vencord/src/userplugins
-git clone https://github.com/zpt0/Questcord.git
+git clone https://github.com/x0cc7/Questcord.git
 cd Questcord
 npm ci
 npm run typecheck   # optional but recommended
@@ -260,8 +260,8 @@ npm run typecheck   # optional but recommended
 <p align="center">See <a href="CONTRIBUTING.md">CONTRIBUTING.md</a> for setup instructions, available scripts (<code>npm run typecheck</code>, <code>npm test</code>, <code>npm run lint</code>, <code>npm run format</code>), and guidelines.</p>
 
 <p align="center">
-  <a href="https://github.com/zpt0/Questcord/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=zpt0/Questcord" alt="Contributors"/>
+  <a href="https://github.com/x0cc7/Questcord/graphs/contributors">
+    <img src="https://contrib.rocks/image?repo=x0cc7/Questcord" alt="Contributors"/>
   </a>
 </p>
 
@@ -270,15 +270,15 @@ npm run typecheck   # optional but recommended
 <h2 align="center">Support</h2>
 
 <p align="center">
-  <a href="https://github.com/zpt0/Questcord/issues/new?template=bug_report.yml">Report a Bug</a> ·
-  <a href="https://github.com/zpt0/Questcord/issues/new?template=feature_request.yml">Request a Feature</a> ·
+  <a href="https://github.com/x0cc7/Questcord/issues/new?template=bug_report.yml">Report a Bug</a> ·
+  <a href="https://github.com/x0cc7/Questcord/issues/new?template=feature_request.yml">Request a Feature</a> ·
   <a href="https://discord.gg/z6EAqeK48p">Discord Server</a>
 </p>
 
 ---
 
 <p align="center">
-  <sub>Made with ❤️ by <a href="https://github.com/zpt0">zpt0</a></sub>
+  <sub>Made with ❤️ by <a href="https://github.com/x0cc7">x0cc7</a></sub>
 </p>
 
 <p align="center">

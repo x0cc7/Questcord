@@ -1,6 +1,6 @@
 /*
  * Questcord, a Vencord plugin that automates Discord Quests
- * Copyright (c) 2026 zpt0
+ * Copyright (c) 2026 x0cc7
  */
 
 import { selectTaskPlatform, QuestsStore, getWebpackModules } from "../core/stores";
